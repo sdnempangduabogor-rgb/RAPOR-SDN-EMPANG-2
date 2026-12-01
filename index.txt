@@ -33,7 +33,7 @@
   <div class="iframe-container">
     <iframe
       id="app"
-      src="http://localhost:8535/"
+      src="http://localhost:8535//"
       scrolling="yes"
       allowfullscreen="true"
       webkitallowfullscreen="true"
